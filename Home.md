@@ -11,6 +11,27 @@ Enthusiastic and dedicated professional with over 15 years of experience in Offi
 Currently enrolled in Mobile Application development at Trios College, I am actively expanding my skill set to stay abreast of the latest technologies and trends.
 What sets me apart is my ability to seamlessly blend my international background and experiences with my ongoing Canadian education. This unique combination enables me to bring diverse perspectives to problem-solving and adapt quickly to dynamic work environments.
 
+# Work Experience 
+
+ ### Frontend Development Experience
+  *  With over 2 years of hands-on experience in frontend development, I have a strong command of HTML, CSS, and JavaScript.
+  *  I am proficient in building responsive and user-friendly web applications, ensuring seamless user experiences across various devices 
+     and platforms.
+  *  My projects have included both individual development and collaborative efforts within agile teams.
+
+ ### IT Support Expertise
+  *  I have spent 2 years providing IT support, troubleshooting technical issues, and implementing solutions to enhance system efficiency.
+  *  My experience includes diagnosing hardware and software problems, managing network infrastructure, and providing technical assistance 
+     to end-users.
+  *  I am skilled in resolving technical issues promptly to minimize downtime and optimize productivity.
+
+ ### Physical Security Background
+  *  With over 10 years of experience in physical security, including three years in Kabul and as a Canadian Security Team Member, I have a 
+     proven track record of ensuring the safety and protection of assets and personnel. 
+  *  My responsibilities have included risk assessment, surveillance monitoring, access control management, and emergency response 
+     coordination. 
+  *  I am adept at implementing security protocols and procedures to mitigate risks and maintain a secure environment.
+
 ## Certificates in Canada
 * Ontario G Driving Licence with two years of experience.
 * WHMIS 2015 Worksite Safety Certificate, S# 2KT243LWC6D7JK.
@@ -19,7 +40,6 @@ What sets me apart is my ability to seamlessly blend my international background
 * Soft Skills and Pre-Employment Program with COSTI in Ontario (4 weeks).
 
 ## Education in Canada
--  Ongoing Mobile Application Development with TriOs college 
--  Cyber Security Offensive and Defensive Program
--  Sheridan College, Ontario, Canada
--  August 2022 – Dec 2022
+-  Ongoing Mobile Application Development with TriOs college,Ontario, CANADA 
+-  Cyber Security Offensive and Defensive Program Sheridan College, Ontario, CANADA
+-  English Language Training Program Niagara College, Ontario, CANADA
