@@ -9,6 +9,17 @@
 ### Installation
   * Visit [**click here**](https://zabihnajeeb.github.io/Zabih)
 
+### File Contents
+* [ZabihNajeeb-Profolio](ZabihNajeeb-Profolio)
+   * [Assets](Assets) **Images and Icons**
+   * [CSS](CSS) **app.css, mediaqueries.css**
+   * [Js](JS) **app.js**
+   * [index.hmtl](index.html)
+   
+
+
+
+
 # Zabih Ullah Najeeb's Portfolio
 > ## Contact Information
 > *  Email: zabih_najeebi@yahoo.com
