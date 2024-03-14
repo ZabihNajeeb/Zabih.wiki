@@ -15,7 +15,8 @@
    * [CSS](CSS) **app.css, mediaqueries.css**
    * [Js](JS) **app.js**
    * [index.hmtl](index.html)
-   
+### Usage
+Please visit my GitHub account by clicking [here](https://zabihnajeeb.github.io/Zabih). Additionally, you can find a link to my website at the bottom of the page labeled [Click here to visit website](here).
 # 
 # Zabih Ullah Najeeb's Portfolio
 > ## Contact Information
