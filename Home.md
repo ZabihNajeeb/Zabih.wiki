@@ -17,6 +17,13 @@
    * [index.hmtl](index.html)
 ### Usage
 Please visit my GitHub account by clicking [here](https://github.com/ZabihNajeeb/Zabih). Additionally, you can find a link to my website at the bottom of the page labeled [Click here to visit website](here).
+
+## My favourite Git command are.
+
+* git commit -m"Message" I like this command you can explain of any changes you made on the project.
+* git push origin main. This command will push all the changes you made to the project
+
+
 # 
 # Zabih Ullah Najeeb's Portfolio
 > ## Contact Information
